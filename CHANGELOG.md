@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/flakeyard/action-flake-lock/compare/v0.4.1...v0.4.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* switch nixpkgs to nixos-26.11 ([#122](https://github.com/flakeyard/action-flake-lock/issues/122)) ([f29a856](https://github.com/flakeyard/action-flake-lock/commit/f29a856f92ef1053a605eb1693ffdf746d1ce1a6))
+
 ## [0.4.1](https://github.com/flakeyard/action-flake-lock/compare/v0.4.0...v0.4.1) (2026-11-17)
 
 
