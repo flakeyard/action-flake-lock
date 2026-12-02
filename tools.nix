@@ -3,11 +3,11 @@
 # `nix run ./dev#update-tools`; do not edit.
 {
   aarch64-linux = {
-    gh = "/nix/store/ywnm77yy8zayljri5ag02s6fbvyxhfil-gh-2.103.3";
-    jq = "/nix/store/k7h1g7z4diql54kc5fk2gl59z80ikaic-jq-1.8.2-bin";
+    gh = "/nix/store/jnzbh8yzfax2yzy8r2lrklr8m4qzc1y8-gh-2.106.0";
+    jq = "/nix/store/k0y48526w5ay3gixa1xg592rdp33slb0-jq-1.8.2-bin";
   };
   x86_64-linux = {
-    gh = "/nix/store/2wc16q4s83x1qb0scn4sqpzg8sh1srdi-gh-2.103.3";
-    jq = "/nix/store/5gzyrb8fdgqcj9qyg0dhz5c20m0k4b78-jq-1.8.2-bin";
+    gh = "/nix/store/9rjcw2f0a8n3d8s0asswyfp47nn1yir3-gh-2.106.0";
+    jq = "/nix/store/0vvpq4547vfdln9nqsxvk8fmhvjl72np-jq-1.8.2-bin";
   };
 }
