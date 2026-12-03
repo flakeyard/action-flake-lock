@@ -193,14 +193,15 @@ and the relative paths hook of [atom-nix][atom-nix] over the Nix files), `shell`
 editorconfig-checker of [atom-text][atom-text] over every file), `treefmt`
 (nixfmt, shfmt, prettier and taplo check the formatting), `workflows`
 (actionlint and zizmor of [atom-workflows][atom-workflows] over the workflows
-and `action.yml`), the atoms over the whole repository, `tools`
-([`tools.nix`](tools.nix) records the store paths of the packages of the root
-flake) and `unit` ([`tests/run.sh`](tests/run.sh)). The `unit` check fetches the
-shell library at the commit that [`action.yml`](action.yml) pins and gives it to
-the tests as `SHELL_LIB`, whose harness and stubs of `gh`, `date` and `sleep`
-they use. Alone, `tests/run.sh` needs `SHELL_LIB` set to a checkout of the
-library, mikefarah `yq` and `jq`, which the development shell has. Run the
-checks with:
+and `action.yml`), `workspace-tool-configs` (of [atom-workspace][atom-workspace]
+for forbidden tool configuration files, [FY-0044][fy-0044]), the atoms over the
+whole repository, `tools` ([`tools.nix`](tools.nix) records the store paths of
+the packages of the root flake) and `unit` ([`tests/run.sh`](tests/run.sh)). The
+`unit` check fetches the shell library at the commit that
+[`action.yml`](action.yml) pins and gives it to the tests as `SHELL_LIB`, whose
+harness and stubs of `gh`, `date` and `sleep` they use. Alone, `tests/run.sh`
+needs `SHELL_LIB` set to a checkout of the library, mikefarah `yq` and `jq`,
+which the development shell has. Run the checks with:
 
 ```sh
 nix flake check --no-update-lock-file ./dev
@@ -289,3 +290,5 @@ yet. Until they are:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0012-develop-in-container.md
 [fy-0042]:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0042-set-up-the-dev-container-with-one-command-and-keep-worktrees-inside-it.md
+[fy-0044]:
+  https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0044-forbid-tool-configs-in-atom-workspace.md
