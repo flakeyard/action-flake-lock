@@ -2,7 +2,7 @@
   description = "action-flake-lock: the tools that the action runs.";
 
   # The only input (ADR-0001); Renovate updates it once a month.
-  inputs.nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?ref=nixos-26.11&rev=3fa8acbc070dd90e4fca0ddf94ed5d7a891c889b&shallow=1";
+  inputs.nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?ref=nixos-26.11&rev=32495c760d5d963a175b0048d9447612acc3574f&shallow=1";
 
   outputs =
     { nixpkgs, ... }:
